@@ -1,4 +1,3 @@
-```markdown
 <p align="center">
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo_text.svg" width="320" alt="Logo de Nest" /></a>
 </p>
@@ -32,7 +31,6 @@ Repositorio inicial en TypeScript del framework [Nest](https://github.com/nestjs
 ```bash
 $ npm install
 
-```
 
 ## Ejecución de la aplicación
 
